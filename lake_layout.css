@@ -1,0 +1,130 @@
+﻿@charset "UTF-8";
+
+/*
+   New Perspectives on HTML5 and CSS3, 7th Edition
+   Tutorial 2
+   Case Problem 4
+   
+   The Great Lakescape Lodge Layout Styles
+   Filename: lake_layout.css
+
+*/
+
+
+/* Structural Styles */
+
+body {
+	display: grid;
+	grid-template-areas:
+		"header header"
+		"leftcol rightcol"
+		"footer footer";
+	grid-template-columns: 3fr 1fr;
+	grid-template-rows: auto 1fr auto;
+	gap: 0;
+	margin: 0 auto;
+	width: 100%;
+	max-width: 1020px;
+	min-width: 640px;
+}
+
+header {
+	grid-area: header;
+}
+
+body > header > img {
+	width: 100%;
+	display: block;
+	margin: 0;
+}
+
+body > section#leftcol {
+	grid-area: leftcol;
+	width: 100%;
+	float: none;
+	padding: 0;
+	font-size: 1em;
+}
+
+body > section#rightcol {
+	grid-area: rightcol;
+	width: 100%;
+	float: none;
+}
+
+footer {
+	grid-area: footer;
+	clear: none;
+	padding: 0.5rem;
+	text-align: center;
+}
+
+address, article, aside, blockquote, body, cite, 
+div, dl, dt, dd, em, figcaption, figure, footer, 
+h1, h2, h3, h4, h5, h6, header, html, img, 
+li, main, nav, ol, p, section, span, ul {
+
+   -webkit-box-sizing: border-box;
+   -moz-box-sizing: border-box;
+   box-sizing: border-box;  
+}
+
+
+/* Header Navigation */
+
+header > nav {
+	display: table;
+	width: 100%;
+}
+
+header > nav > ul {
+	display: table-row;
+	list-style-type: none;
+}
+
+header > nav > ul > li {
+	display: table-cell;
+	text-align: center;
+}
+
+header > nav a {
+	display: block;
+	width: 100%;
+}
+
+header > nav a:hover,
+header > nav a:focus {
+    background-color: #e0e0e0;
+    color: #333;
+    text-decoration: underline;
+}
+/*Help users use the navigation bar more conveniently.*/
+
+/* Section Layout */
+
+section#leftcol aside {
+	width: 45%;
+	float: left;
+	margin-left: 2.5%;
+	margin-right: 2.5%;
+	margin-bottom: 20px;
+	color:rgba(255, 255, 255, 0.925)
+}
+
+
+
+section#leftcol img {
+	width: 100%;
+	display: block;
+}
+#rightcol nav ul li a {
+  line-height: 0.1; 
+  margin-bottom: 0.1em; 
+  display: inline-block; 
+  padding: 0.1px 28px; 
+}
+
+section#leftcol aside h1 {
+    color: rgb(255, 255, 255);
+}
+

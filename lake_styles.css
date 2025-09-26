@@ -1,0 +1,157 @@
+@charset "UTF-8";
+/*
+   New Perspectives on HTML5 and CSS3, 7th Edition
+   Tutorial 2
+   Case Problem 4
+   
+   Great Lakescape Lodge Style Sheet
+   Author: Weihan Zhou
+   Date:   2025.9.25
+   
+   Filename: lake_styles.css
+
+*/
+@font-face {
+  font-family: cac_champagne; /* set name */
+  src: url(cac_champagne.woff);
+  src: url(cac_champagne.ttf); /* url of the font */
+}
+
+@font-face {
+  font-family: DobkinPlain; /* set name */
+  src: url(DobkinPlain.woff);
+  src: url(DobkinPlain.ttf); /* url of the font */
+}
+
+p{
+    justify-content: space-around;
+    text-align: justify;
+    padding-left: 10px;
+    padding-right: 20px;
+    color:white;
+}
+#rightcol h2{
+    font-family: cac_champagne; /* use font */
+    font-size: 1.8rem;
+    color: rgb(214, 208, 208);
+    padding-left: 1.1em;
+    margin-bottom: 0%;
+}
+#rightcol ul li a{
+    font-size: 0.9rem;
+    padding:1.2em;
+    padding-left:3em;
+    text-decoration: none;
+    color: rgba(236, 234, 234, 0.411);
+    
+}
+
+
+
+body > section#leftcol {
+    background-color: rgb(26, 25, 25);
+    color: rgb(202, 197, 197);
+    font-size: 1.2rem;
+    line-height: 1.6;
+    
+    
+}
+
+body > section#rightcol {
+    background-color:rgb(95, 48, 84);
+    color: rgba(202, 197, 197, 0.959);
+    font-size: 1rem;
+    line-height: 1.7;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+body {
+    background-color: rgb(152, 153, 95);/*set main background color*/
+}
+#welcome 
+{
+    font-size: 3.0rem;
+    line-height: 0.01;
+    padding: 0.3rem;
+    font-family: cac_champagne;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex; 
+    flex-wrap: wrap;
+    flex:1 1 auto;
+    font-size:0.9em;
+}
+
+nav ul li {
+    margin: 0 1rem;
+}
+header nav ul li{
+    background-color:rgb(116, 70, 116)
+}
+
+header nav ul li a {
+    font-size: 1.1rem;
+    color: rgba(156, 154, 154, 0.918);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px;
+}
+footer{
+    background-color: rgb(70, 67, 67);
+    color: rgb(202, 197, 197);
+    font-size: 1rem;
+    line-height: 1.6;
+    text-align: center;
+}
+aside:nth-of-type(1) {
+    background-color: rgb(187, 138, 110);
+    color: rgb(202, 197, 197);
+    font-size: 1.1rem;
+    line-height: 1.6;
+
+}
+aside:nth-of-type(1) h1{
+    background-color: rgb(187, 138, 110);
+    color: rgb(202, 197, 197);
+    font-size: 1.5rem;
+    line-height: 0.6;
+    text-align: center;
+}
+aside:nth-of-type(2) {
+    background-color: rgb(156, 140, 68);
+    color: rgb(202, 197, 197);
+    font-size: 1rem;
+    line-height: 1.6;
+    
+}
+aside:nth-of-type(2) h1{
+    background-color: rgb(156, 140, 68);
+    color: rgb(202, 197, 197);
+    font-size: 1.5rem;
+    line-height: 0.6;
+    text-align: center;
+}
+
+blockquote{
+    color: rgba(210, 12, 250, 0.808);
+    font-size: 1.2rem;
+    margin: 10px 10px;
+    
+}
+
+blockquote::before {
+    content: "“"; 
+    color: rgb(255, 12, 174);
+    font-size: 2rem;
+    font-weight: bold;
+}
+blockquote::after {
+    content: "”"; 
+    color: rgb(253, 17, 194);
+    font-size: 2rem;
+    font-weight: bold;
+}
